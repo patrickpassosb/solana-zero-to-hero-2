@@ -1,0 +1,11 @@
+{
+  "programId": "AWhSJEmrnS7wSQWh4CbxC9RivSLGjpYt9dr2CRUQ4sn9",
+  "authority": "J4RysLwVkxhnU3TGK3ACWVB3jQnnFoykSQmCHwpL42UF",
+  "counter": "4GaGxaVEJb3ibJfrtNTav7jyNEHk1TA72uvoNrnjhwM5",
+  "initializeSignature": "2h2Hud6ZgUMDAg95gN6Phd2kGaijMXmvtz86mJ11fdtu938jJCZg9SXop41UgGHvmirE5HDtTHBvEXmRgn2kDjrL",
+  "incrementSignature": "UY4akpfqENWewiR43vePst7VDr1qJCJvLQn2sRffVrLuuDZHbhBVpPxaehQjVuLGvcYtFeuCiM8szaAJBUzpzPy",
+  "deployExplorer": "https://explorer.solana.com/address/AWhSJEmrnS7wSQWh4CbxC9RivSLGjpYt9dr2CRUQ4sn9?cluster=devnet",
+  "initializeExplorer": "https://explorer.solana.com/tx/2h2Hud6ZgUMDAg95gN6Phd2kGaijMXmvtz86mJ11fdtu938jJCZg9SXop41UgGHvmirE5HDtTHBvEXmRgn2kDjrL?cluster=devnet",
+  "incrementExplorer": "https://explorer.solana.com/tx/UY4akpfqENWewiR43vePst7VDr1qJCJvLQn2sRffVrLuuDZHbhBVpPxaehQjVuLGvcYtFeuCiM8szaAJBUzpzPy?cluster=devnet",
+  "counterValue": "1"
+}

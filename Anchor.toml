@@ -1,0 +1,22 @@
+[toolchain]
+package_manager = "npm"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+solana_zero_to_hero_2 = "AWhSJEmrnS7wSQWh4CbxC9RivSLGjpYt9dr2CRUQ4sn9"
+
+[programs.devnet]
+solana_zero_to_hero_2 = "AWhSJEmrnS7wSQWh4CbxC9RivSLGjpYt9dr2CRUQ4sn9"
+
+[provider]
+cluster = "Devnet"
+wallet = "../solana-zero-to-hero-1/challenge-wallet.json"
+
+[scripts]
+test = "cargo test"
+interact = "node scripts/interact.js"
+
+[hooks]
