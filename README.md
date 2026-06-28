@@ -26,4 +26,4 @@ anchor run interact
 - Initialize tx Explorer link: https://explorer.solana.com/tx/2h2Hud6ZgUMDAg95gN6Phd2kGaijMXmvtz86mJ11fdtu938jJCZg9SXop41UgGHvmirE5HDtTHBvEXmRgn2kDjrL?cluster=devnet
 - Increment tx Explorer link: https://explorer.solana.com/tx/UY4akpfqENWewiR43vePst7VDr1qJCJvLQn2sRffVrLuuDZHbhBVpPxaehQjVuLGvcYtFeuCiM8szaAJBUzpzPy?cluster=devnet
 - Counter account: `4GaGxaVEJb3ibJfrtNTav7jyNEHk1TA72uvoNrnjhwM5` (final value: 1)
-- Public GitHub repository: pending
+- Public GitHub repository: https://github.com/patrickpassosb/solana-zero-to-hero-2
